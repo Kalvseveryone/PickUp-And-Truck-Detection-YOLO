@@ -1,0 +1,12 @@
+# Dataset
+datasets/
+dataset_merged/
+
+# YOLO weights and runs
+runs/
+*.pt
+yolov8n.pt
+
+# Python caches
+__pycache__/
+*.pyc
